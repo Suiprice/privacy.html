@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Privacy Policy - Skool Profit Calculator</title>
+</head>
+<body>
+    <h1>Privacy Policy - Skool Profit Calculator</h1>
+    <p><strong>Last updated: February 17, 2025</strong></p>
+    
+    <h2>Data Collection</h2>
+    <p>Skool Profit Calculator does NOT collect, store, or transmit any user data.</p>
+    
+    <h2>What the Extension Does</h2>
+    <p>This extension only reads publicly visible information on Skool.com pages (member count, admin count, pricing) to calculate estimated revenue locally in your browser.</p>
+    
+    <h2>Permissions</h2>
+    <p>The extension requires access to skool.com to display revenue calculations on community pages. No data leaves your device.</p>
+    
+    <h2>Contact</h2>
+    <p>For questions, contact: [ton email]</p>
+</body>
+</html>
+```
+
+### 2. **Justification pour le code distant**
+Clique sur "Pratiques en matière de confidentialité" et **coche "N/A" ou "Non utilisé"** car tu n'utilises PAS de code distant (tout est local).
+
+### 3. **Justification pour l'autorisation d'hôte**
+Explique pourquoi tu as besoin d'accéder à `skool.com` :
+```
+This extension needs access to skool.com to read publicly available community information (member count, pricing) and display calculated revenue estimates directly on the page.
+```
+
+### 4. **Objectif unique**
+Dans "Pratiques en matière de confidentialité", explique l'objectif :
+```
+Calculate and display estimated monthly revenue for Skool communities based on publicly visible data.
